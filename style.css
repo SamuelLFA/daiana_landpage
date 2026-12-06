@@ -454,7 +454,7 @@ nav.scrolled {
 }
 
 /* ─── HOW IT WORKS ─── */
-.how { background: var(--cream); }
+.how { background: var(--white); }
 
 .how-header {
   display: flex;
@@ -471,10 +471,10 @@ nav.scrolled {
 }
 
 .how-card {
-  background: var(--white);
+  background: var(--cream-mid);
   border-radius: var(--radius);
   padding: 2.2rem;
-  border: 1px solid rgba(76,99,136,.06);
+  border: 1px solid rgba(76,99,136,.08);
   position: relative;
   overflow: hidden;
   transition: transform 0.28s, box-shadow 0.28s;
@@ -526,7 +526,7 @@ nav.scrolled {
 }
 
 /* ─── ABOUT ME ─── */
-.qual { background: var(--white); }
+.qual { background: var(--cream); }
 
 .qual-inner {
   display: grid;
@@ -786,6 +786,16 @@ footer {
 }
 
 @media (max-width: 640px) {
+  nav {
+    padding: 0.85rem 1rem;
+  }
+
+  .nav-logo {
+    font-size: clamp(0.82rem, 3.9vw, 1.05rem);
+    white-space: nowrap;
+    text-align: center;
+  }
+
   .about-cards {
     grid-auto-columns: 84%;
     gap: 1rem;
