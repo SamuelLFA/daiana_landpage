@@ -56,3 +56,23 @@ if (aboutTrack) {
     }
   }, true);
 }
+
+// FAQ accordion
+const faqItems = document.querySelectorAll('.faq-item');
+faqItems.forEach((item) => {
+  const trigger = item.querySelector('.faq-trigger');
+  if (!trigger) return;
+
+  trigger.addEventListener('click', () => {
+    const willOpen = !item.classList.contains('is-open');
+    faqItems.forEach((other) => {
+      other.classList.remove('is-open');
+      const otherTrigger = other.querySelector('.faq-trigger');
+      if (otherTrigger) otherTrigger.setAttribute('aria-expanded', 'false');
+    });
+    if (willOpen) {
+      item.classList.add('is-open');
+      trigger.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
